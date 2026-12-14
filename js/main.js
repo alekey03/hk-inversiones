@@ -7,8 +7,9 @@
 
   // ---------- Contact data ----------
   $$('[data-wa]').forEach((a) => (a.href = waLink(a.dataset.wa)));
+  $$('[data-wa-text]').forEach((e) => (e.textContent = HK.whatsappTexto));
   $$('[data-tel]').forEach((e) => (e.textContent = HK.telefono));
-  $$('[data-call]').forEach((a) => (a.href = `tel:+${HK.whatsapp}`));
+  $$('[data-call]').forEach((a) => (a.href = `tel:+${HK.telefonoLlamar}`));
   $$('[data-email]').forEach((e) => (e.textContent = HK.email));
   $$('[data-mail]').forEach((a) => (a.href = `mailto:${HK.email}?subject=${encodeURIComponent('Cotización - HK Inversiones')}`));
   $$('[data-oficina]').forEach((e) => (e.textContent = HK.oficina));
