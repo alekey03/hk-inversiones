@@ -1,8 +1,8 @@
 // Datos del catálogo HK 2027. Para agregar o cambiar productos, edita solo este archivo.
 const HK = {
-  whatsapp: '51974512495',          // número al que van todos los botones de WhatsApp
-  whatsappTexto: '+51 974 512 495',
-  telefono: '+51 908 018 988',      // número para "Llamar" (el del catálogo)
+  whatsapp: '51908018988',          // número de WhatsApp y de llamadas
+  whatsappTexto: '+51 908 018 988',
+  telefono: '+51 908 018 988',
   telefonoLlamar: '51908018988',
   email: 'ventashkinversiones@gmail.com',
   oficina: 'Av. Oscar R. Benavides 483 – Cercado de Lima',
