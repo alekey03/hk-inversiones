@@ -8,6 +8,7 @@
   // ---------- Contact data ----------
   $$('[data-wa]').forEach((a) => (a.href = waLink(a.dataset.wa)));
   $$('[data-tel]').forEach((e) => (e.textContent = HK.telefono));
+  $$('[data-call]').forEach((a) => (a.href = `tel:+${HK.whatsapp}`));
   $$('[data-email]').forEach((e) => (e.textContent = HK.email));
   $$('[data-mail]').forEach((a) => (a.href = `mailto:${HK.email}?subject=${encodeURIComponent('Cotización - HK Inversiones')}`));
   $$('[data-oficina]').forEach((e) => (e.textContent = HK.oficina));
@@ -131,7 +132,7 @@
   // Active nav link
   const secs = $$('main section[id]');
   const navObs = new IntersectionObserver((ents) => ents.forEach((en) => {
-    if (en.isIntersecting) $$('.nav a').forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === `#${en.target.id}`));
+    if (en.isIntersecting) $$('.nav a, .tabbar__item[href]').forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === `#${en.target.id}`));
   }), { rootMargin: '-45% 0px -50% 0px' });
   secs.forEach((s) => navObs.observe(s));
 
