@@ -18,11 +18,12 @@ const ANCHOS_BANDEJA = ['50 × 50', '100 × 50', '100 × 100', '150 × 100', '20
   '350 × 100', '400 × 100', '450 × 100', '500 × 100', '550 × 100', '600 × 100'];
 const tablaBandeja = {
   cols: ['Ítem', 'Ancho × Alto (mm)', 'Largo (m)', 'Espesores (mm)'],
-  rows: ANCHOS_BANDEJA.map((a, i) => [i + 1, a, '2.4', '1 / 1.2 / 1.5']),
+  rows: ANCHOS_BANDEJA.map((a, i) => [i + 1, a, '2.40', '1 / 1.2 / 1.5']),
 };
+const ESPEC_BANDEJA = 'Espesores de 1 mm (1/24"), 1.2 mm (1/20") y 1.5 mm (1/16"), largo de 2.40 m. Fabricamos medidas especiales.';
 
 const CATEGORIAS = [
-  { id: 'bandejas', nombre: 'Bandejas portacables', icono: 'tray', desc: 'Ranuradas y tipo escalera, galvanizadas en caliente y en frío.' },
+  { id: 'bandejas', nombre: 'Bandejas portacables', icono: 'tray', desc: 'Ranuradas, tipo escalerilla y lisas, en fierro galvanizado de origen.' },
   { id: 'accesorios-bandeja', nombre: 'Accesorios de bandeja', icono: 'puzzle', desc: 'Tees, curvas, reducciones, uniones y tapas.' },
   { id: 'soporteria', nombre: 'Soportería', icono: 'bolt', desc: 'Riel strut, tacos, varillas, soportes y fijaciones.' },
   { id: 'conduit', nombre: 'Tubería Conduit', icono: 'pipe', desc: 'Sistemas EMT e IMC con sus accesorios.' },
@@ -33,10 +34,13 @@ const CATEGORIAS = [
 const PRODUCTOS = [
   // ---------- BANDEJAS ----------
   { cat: 'bandejas', nombre: 'Bandeja ranurada', img: 'bandeja-ranurada', destacado: true,
-    desc: 'Fabricada con materiales resistentes, organiza y protege el cableado en todo tipo de instalaciones. También disponible en versión lisa a solicitud.',
+    desc: `Fierro galvanizado de origen. Organiza y protege el cableado, con ranuras que ventilan la instalación. ${ESPEC_BANDEJA}`,
     tabla: tablaBandeja },
-  { cat: 'bandejas', nombre: 'Bandeja tipo escalera', img: 'bandeja-escalera', destacado: true,
-    desc: 'Ideal para cableado pesado y alta ventilación. Estructura robusta con travesaños de fierro galvanizado.',
+  { cat: 'bandejas', nombre: 'Bandeja tipo escalerilla', img: 'bandeja-escalera', destacado: true,
+    desc: `Fierro galvanizado de origen. Ideal para cableado pesado y alta ventilación, con travesaños robustos. ${ESPEC_BANDEJA}`,
+    tabla: tablaBandeja },
+  { cat: 'bandejas', nombre: 'Bandeja lisa', img: 'bandeja-lisa', destacado: true,
+    desc: `Fierro galvanizado de origen. Fondo cerrado y tapa para proteger el cableado del polvo y los golpes. ${ESPEC_BANDEJA}`,
     tabla: tablaBandeja },
 
   // ---------- ACCESORIOS DE BANDEJA ----------
